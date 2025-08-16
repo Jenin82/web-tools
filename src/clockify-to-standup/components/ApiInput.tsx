@@ -150,7 +150,7 @@ export const ApiInput = ({
                   mode="single"
                   selected={startDate}
                   onSelect={setStartDate}
-                  initialFocus
+                  autoFocus
                 />
               </PopoverContent>
             </Popover>
@@ -173,7 +173,7 @@ export const ApiInput = ({
                   mode="single"
                   selected={endDate}
                   onSelect={setEndDate}
-                  initialFocus
+                  autoFocus
                 />
               </PopoverContent>
             </Popover>
