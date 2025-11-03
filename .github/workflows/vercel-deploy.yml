@@ -1,0 +1,14 @@
+name: Vercel Deploy
+
+on:
+  workflow_dispatch:
+
+jobs:
+  trigger-empty-commit:
+    uses: Jenin82/ci-cd/.github/workflows/empty-commit.yml@main
+    with:
+      author: ${{ secrets.COMMIT_AUTHOR }}
+      message: ${{ secrets.COMMIT_MESSAGE }}
+      branch: main
+    secrets:
+      token: ${{ secrets.GITHUB_TOKEN }}
